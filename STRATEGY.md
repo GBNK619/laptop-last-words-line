@@ -18,3 +18,7 @@ enough to read in one glance and to win the sharpness tiebreak against longer
 entries of equal funniness. The program itself is deliberately plain: it
 validates length, single-line shape, and non-blank content, writes UTF-8 to
 the output directory, and reads the file back to confirm what landed.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 78 characters, one line, within the 1-120 gate.
